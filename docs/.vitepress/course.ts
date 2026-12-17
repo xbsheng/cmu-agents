@@ -185,7 +185,7 @@ export const courseModules: CourseModule[] = [
         topic: 'Orchestration and Monitoring',
         title: '编排与监控：把行为写进图',
         oneLiner: '工作流把决策写进代码；trace 与监控让“应该发生什么”变成“实际发生了什么”。',
-        video: false,
+        video: true,
         minutes: 5
       }
     ]

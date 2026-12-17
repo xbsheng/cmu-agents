@@ -8,7 +8,8 @@ outline: [2, 3]
 
 <div class="meta-card">
 <p><strong>2026-10-20 · Daniel Fried · 39 slides</strong></p>
-<p>本讲暂无录像，以下笔记基于 slides 整理；没有 transcript，因此不含时间戳与视频链接。</p>
+<p>录像：<a href="https://www.youtube.com/watch?v=qX8_ct9cqC0" target="_blank" rel="noreferrer">Lecture 15 · Orchestration and Monitoring</a></p>
+<p>本讲笔记基于 slides 整理，暂未标注视频时间戳。</p>
 <p>Slides：<a href="https://www.cmu-agents.com/slides/lecture-15-orchestration-and-monitoring.pdf" target="_blank" rel="noreferrer">lecture-15-orchestration-and-monitoring.pdf</a></p>
 <p>前置：Skills（第 4 讲）、Planning 与 MACU（第 5 讲）、Automations 与单 agent 基线（第 14 讲）</p>
 </div>
