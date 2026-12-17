@@ -33,7 +33,7 @@
 
 - [7a · Agent Safety](docs/notes/lecture-13-agent-safety.md)
 - [7b · OpenHands](docs/notes/lecture-14-openhands.md)
-- [9a · Orchestration and Monitoring](docs/notes/lecture-15-orchestration-and-monitoring.md)（暂无录像，基于 slides）
+- [9a · Orchestration and Monitoring](docs/notes/lecture-15-orchestration-and-monitoring.md)（笔记基于 slides）
 
 ## 精华版
 
@@ -549,6 +549,7 @@ npm run docs:check
 
 - 模块: Agent Frameworks
 - Slides: [Lecture 15 slides](slides/lecture-15-orchestration-and-monitoring.pdf)
+- 录像: [Lecture 15 recording](https://www.youtube.com/watch?v=qX8_ct9cqC0)
 - 阅读材料:
   - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
   - [Thinking in LangGraph](https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph)
