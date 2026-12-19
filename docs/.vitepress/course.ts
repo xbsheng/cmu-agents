@@ -189,6 +189,84 @@ export const courseModules: CourseModule[] = [
         minutes: 5
       }
     ]
+  },
+  {
+    "id": "interaction",
+    "title": "工作与人机交互",
+    "lectures": [
+      {
+        "code": "10a",
+        "slug": "lecture-17-future-of-work",
+        "sidebar": "10a · Agent 与人类工作的未来",
+        "topic": "Agents and the Future of Work",
+        "title": "Agent 与人类工作的未来",
+        "oneLiner": "要判断 Agent 能否承担真实工作，需要同时检查任务来源、环境可用性和评价标准。",
+        "minutes": 5,
+        "video": true
+      },
+      {
+        "code": "10b",
+        "slug": "lecture-18-multi-agent-systems",
+        "sidebar": "10b · 多 Agent 交互",
+        "topic": "Multi-Agent Interaction",
+        "title": "多 Agent 交互",
+        "oneLiner": "多 Agent 的价值取决于可独立分解的工作、可信的共享进度和协调成本。",
+        "minutes": 5,
+        "video": true
+      },
+      {
+        "code": "12a",
+        "slug": "lecture-19-human-agent-interaction",
+        "sidebar": "12a · 人机协作中的 Agent",
+        "topic": "Human-Agent Interaction",
+        "title": "人机协作中的 Agent",
+        "oneLiner": "人机协作评测应同时追踪任务完成、用户控制和使用者理解。",
+        "minutes": 5,
+        "video": true
+      }
+    ]
+  },
+  {
+    "id": "search",
+    "title": "搜索与推理",
+    "lectures": [
+      {
+        "code": "12b",
+        "slug": "lecture-20-reranking-and-critics",
+        "sidebar": "12b · 重排与 Critic 模型",
+        "topic": "Reranking and Critic Models",
+        "title": "重排与 Critic 模型",
+        "oneLiner": "推理时搜索要同时提升候选覆盖和识别正确结果的能力。",
+        "minutes": 5,
+        "video": true
+      },
+      {
+        "code": "13a",
+        "slug": "lecture-21-tree-search",
+        "sidebar": "13a · 树搜索与规划",
+        "topic": "Tree Search",
+        "title": "树搜索与规划",
+        "oneLiner": "规划搜索的核心是状态、分支、价值判断与环境成本。",
+        "minutes": 5,
+        "video": true
+      }
+    ]
+  },
+  {
+    "id": "advanced",
+    "title": "进阶话题",
+    "lectures": [
+      {
+        "code": "13b",
+        "slug": "lecture-22-trustworthy-agents",
+        "sidebar": "13b · 如何信任 AI Agent",
+        "topic": "How to Trust Your AI Agents",
+        "title": "如何信任 AI Agent",
+        "oneLiner": "可靠性来自可重复的环境检查，信任还需要用户能理解结果和控制交互。",
+        "minutes": 5,
+        "video": true
+      }
+    ]
   }
 ]
 
@@ -205,7 +283,7 @@ export const notesSidebar = courseModules.map((module) => ({
 export const essenceSidebar = [
   {
     text: '开始',
-    items: [{ text: '总览 · 75 分钟路线', link: '/essence/' }]
+    items: [{ text: '总览 · 105 分钟路线', link: '/essence/' }]
   },
   ...courseModules.map((module) => ({
     text: module.title,
