@@ -1,12 +1,12 @@
 # 卡内基梅隆大学 11-768 · AI Agents (Fall 2026)
 
-来源: [cmu-agents.com](https://www.cmu-agents.com) · Slides 已下载至 `slides/`
+来源: [cmu-agents.com](https://www.cmu-agents.com) · 历史课件存于 `slides/`，新增公开课件链接至课程官网
 
 在线阅读：<https://xbsheng.github.io/cmu-agents/>
 
 ## 课程笔记
 
-已整理 15 讲详细讲义（按模块）：
+已整理 21 讲详细讲义（按模块）：
 
 **导论与 Agent 能力**
 
@@ -33,11 +33,26 @@
 
 - [7a · Agent Safety](docs/notes/lecture-13-agent-safety.md)
 - [7b · OpenHands](docs/notes/lecture-14-openhands.md)
-- [9a · Orchestration and Monitoring](docs/notes/lecture-15-orchestration-and-monitoring.md)（笔记基于 slides）
+- [9a · Orchestration and Monitoring](docs/notes/lecture-15-orchestration-and-monitoring.md)（笔记基于 slides，附录像入口）
+
+**工作与人机交互**
+
+- [10a · Agent 与人类工作的未来](docs/notes/lecture-17-future-of-work.md)
+- [10b · 多 Agent 交互](docs/notes/lecture-18-multi-agent-systems.md)
+- [12a · 人机协作中的 Agent](docs/notes/lecture-19-human-agent-interaction.md)
+
+**搜索与推理**
+
+- [12b · 重排与 Critic 模型](docs/notes/lecture-20-reranking-and-critics.md)
+- [13a · 树搜索与规划](docs/notes/lecture-21-tree-search.md)
+
+**进阶话题**
+
+- [13b · 如何信任 AI Agent](docs/notes/lecture-22-trustworthy-agents.md)
 
 ## 精华版
 
-15 讲各有一张 5 分钟速读卡，另有 75 分钟学习路线、系统栈与跨讲对照表：[精华版总览](docs/essence/index.md)。
+21 讲各有一张 5 分钟速读卡，另有 105 分钟学习路线、系统栈与跨讲对照表：[精华版总览](docs/essence/index.md)。
 
 在线阅读时，顶部导航可在「课程笔记」与「精华版」之间切换；每一讲的两种版本页一一对应。
 
@@ -51,6 +66,8 @@ npm run docs:check
 `docs:check` 会检查站内链接、幻灯片图片引用、sitemap 和 KaTeX 渲染错误；CI 在构建后自动执行。
 
 ## 课程安排
+
+截至 2026-12-20，已核对 21 讲公开课件与课程录像。录像以授课教师发布的 [Fall 2026 播放列表](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM) 为准。
 
 ### 1a · Tue, Aug 25 — Course Overview: What Is an Agent?
 
@@ -585,51 +602,74 @@ npm run docs:check
 
 ### 9b · Thu, Oct 22 — Safety 2: Observability and Monitoring
 
+据授课教师说明，这一讲仅供 CMU 校内；课程官网未附公开课件。
+
 - 模块: Frameworks and Safety
 - 讲师: [Eric Wallace](https://www.ericswallace.com/)
 
 ### 10a · Tue, Oct 27 — Agents and the Future of Work
 
-- 模块: Interaction and Projects
+- 模块: Interaction
 - 讲师: [Zora Wang](https://zorazrw.github.io/)
+- Slides: [官方课件](https://www.cmu-agents.com/slides/2026-10-27-zora-wang.pdf)
+- 录像: [课程录像](https://www.youtube.com/watch?v=rhj9AdsWDYM)
+- 笔记: [中文讲义](docs/notes/lecture-17-future-of-work.md)
 
-### 10b · Thu, Oct 29 — Interaction 1: Multi-Agent Interaction
+### 10b · Thu, Oct 29 — Multi-Agent Interaction
 
-- 模块: Interaction and Projects
+- 模块: Interaction
 - 讲师: [Saujas Vaduguru](https://saujasv.github.io/)
 - **Assignment 3 due: Training**
+- Slides: [官方课件](https://www.cmu-agents.com/slides/lecture-18-multi-agent-systems.pdf)
+- 录像: [课程录像](https://www.youtube.com/watch?v=t3zeTlQBt3Y)
+- 笔记: [中文讲义](docs/notes/lecture-18-multi-agent-systems.md)
 
-### 11a · Tue, Nov 3 — Project hours
+### 11a · Tue, Nov 3 — University holiday (no class)
 
 ### 11b · Thu, Nov 5 — Project hours
 
-### 12a · Tue, Nov 10 — Interaction 2: Human-Agent Interaction
+### 12a · Tue, Nov 10 — Human-Agent Interaction
 
-- 模块: Interaction and Projects
+- 模块: Interaction
 - 讲师: [Valerie Chen](https://valeriechen.github.io/)
+- Slides: [官方课件](https://www.cmu-agents.com/slides/2026-11-10-valerie-chen.pdf)
+- 录像: [课程录像](https://www.youtube.com/watch?v=BpIVqnbSwuM)
+- 笔记: [中文讲义](docs/notes/lecture-19-human-agent-interaction.md)
 
-### 12b · Thu, Nov 12 — Search 1: Reranking and Critic Models
+### 12b · Thu, Nov 12 — Reranking and Critic Models
 
 - 模块: Search and Inference
+- Slides: [官方课件](https://www.cmu-agents.com/slides/lecture-20-search-basics.pdf)
+- 录像: [课程录像](https://www.youtube.com/watch?v=0ju3yJP47JM)
+- 笔记: [中文讲义](docs/notes/lecture-20-reranking-and-critics.md)
 
-### 13a · Tue, Nov 17 — Search 2: Tree Search
+### 13a · Tue, Nov 17 — Tree Search
 
 - 模块: Search and Inference
 - 讲师: [JY Koh](https://jykoh.com/)
+- Slides: [官方课件](https://www.cmu-agents.com/slides/2026-11-17-jy-koh.pdf)
+- 录像: [课程录像](https://www.youtube.com/watch?v=ynZna2zE-Dk)
+- 笔记: [中文讲义](docs/notes/lecture-21-tree-search.md)
 
-### 13b · Thu, Nov 19 — Guest Lecture
+### 13b · Thu, Nov 19 — How to Trust Your AI Agents
 
 - 模块: Advanced Topics
 - 讲师: [Karthik Narasimhan](https://www.cs.princeton.edu/~karthikn/)
+- Slides: [官方课件](https://www.cmu-agents.com/slides/2026-11-19-karthik-narasimhan.pdf)
+- 录像: [课程录像](https://www.youtube.com/watch?v=Npwta2MZFEk)
+- 笔记: [中文讲义](docs/notes/lecture-22-trustworthy-agents.md)
 
-### 14a · Tue, Nov 24 — Guest Lecture
+### 14a · Tue, Nov 24 — Lessons in Building a Coding Agent
 
 - 模块: Advanced Topics
 - 讲师: [Sasha Rush](https://srush.github.io/)
+- 课程官网列出主题，未核实公开课件和录像。
 
 ### 14b · Thu, Nov 26 — Thanksgiving - No class
 
 ### 15a · Tue, Dec 1 — Final presentations (posters)
 
 ### 15b · Thu, Dec 3 — Final presentations (posters)
+
+12 月 1 日和 3 日是课表所列海报展示场次，官网未附展示资料。
 

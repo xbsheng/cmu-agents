@@ -1,17 +1,17 @@
 ---
-title: 精华版 · 75 分钟串起 AI Agents
-description: CMU 11-768 AI Agents 精华版：15 讲压缩成 15 张速读卡，用 75 分钟建立 Agent 的核心知识骨架。
+title: 精华版 · 105 分钟串起 AI Agents
+description: CMU 11-768 AI Agents 精华版：21 讲压缩成 21 张速读卡，用 105 分钟建立 Agent 的核心知识骨架。
 pageClass: essence-page essence-home
 outline: [2, 3]
 ---
 
-# 用 75 分钟，搭起 AI Agents 的知识骨架
+# 用 105 分钟，搭起 AI Agents 的知识骨架
 
-<p class="brief-lead">15 讲详细讲义，压缩成 15 张速读卡。每讲保留一个核心判断、一条机制链、两三个易错点；先建立骨架，再按需回到详细讲义填细节。</p>
+<p class="brief-lead">21 讲详细讲义，压缩成 21 张速读卡。每讲保留一个核心判断、一条机制链、两三个易错点；先建立骨架，再按需回到详细讲义填细节。</p>
 
 <div class="brief-actions">
   <a class="brief-btn" href="./lecture-01-agents">从 1a 开始</a>
-  <a class="brief-btn brief-btn--ghost" href="#lectures">先看 15 讲目录</a>
+  <a class="brief-btn brief-btn--ghost" href="#lectures">先看 21 讲目录</a>
 </div>
 
 ## 三条学习路径 {#paths}
@@ -19,7 +19,7 @@ outline: [2, 3]
 | 路径 | 时间 | 读什么 |
 |---|---|---|
 | 考前速通 | 15 分钟 | 只读下面的六个判断与每讲的一句话，先建立索引。 |
-| 主线通读 | 75 分钟 | 按模块顺序读完 15 张速读卡，每张 4–6 分钟。 |
+| 主线通读 | 105 分钟 | 按模块顺序读完 21 张速读卡，每张 4–6 分钟。 |
 | 深入补齐 | 3 小时 | 速读卡 → 对应详细讲义 → 自测题，重点补推导、实验数字与论文出处。 |
 
 ## 一张图：Agent 是系统 {#system}
@@ -58,7 +58,7 @@ outline: [2, 3]
   <div class="claim"><strong>安全与评测都是系统设计。</strong><p>安全不是拒答，而是最小权限、可重置环境与执行前检查；评测不是跑分，而是用对的验证器回答“它到底能不能用”。</p></div>
 </div>
 
-## 15 讲速读 {#lectures}
+## 21 讲速读 {#lectures}
 
 <CourseCards module="intro" />
 
