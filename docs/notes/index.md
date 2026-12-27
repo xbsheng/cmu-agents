@@ -2,6 +2,10 @@
 pageClass: notes-index
 ---
 
+<script setup>
+import CourseTable from '../.vitepress/theme/components/CourseTable.vue'
+</script>
+
 # 课程笔记
 
 本目录按课程讲次整理中文详细讲义。笔记基于公开的 lecture slides 整理，部分讲次也参考课程录像。笔记保留英文术语，并在有对应标注时提供时间戳和页码，方便回看原始材料。

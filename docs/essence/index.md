@@ -7,6 +7,7 @@ outline: [2, 3]
 
 <script setup>
 import { courseModules } from "../.vitepress/course"
+import CourseCards from '../.vitepress/theme/components/CourseCards.vue'
 </script>
 
 # 用 105 分钟，搭起 AI Agents 的知识骨架

@@ -36,6 +36,22 @@ export default defineConfig({
   // Override with DOCS_BASE=/ when deploying to a custom domain.
   base,
   cleanUrls: true,
+  vite: {
+    css: {
+      postcss: {
+        plugins: [{
+          postcssPlugin: 'katex-woff2',
+          Once(root) {
+            root.walkDecls('src', (declaration) => {
+              if (!declaration.source?.input.file?.match(/[/\\]katex[/\\]dist[/\\]katex\.min\.css$/)) return
+              // VitePress targets modern browsers, which use the first (WOFF2) source.
+              declaration.value = declaration.value.replace(/(format\(["']woff2["']\)),.+$/, '$1')
+            })
+          }
+        }]
+      }
+    }
+  },
   // 页面 chunk 较大，关闭全量预取；首次访问少拉几百 KB，点击时再加载目标页。
   router: { prefetchLinks: false },
   lastUpdated: true,
@@ -95,6 +111,10 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+          _render(source, env, md) {
+            const html = md.render(source, Object.assign(env, { searchIndex: true }))
+            return env.frontmatter?.search === false ? '' : html
+          },
         translations: {
           button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
           modal: {
@@ -137,6 +157,18 @@ export default defineConfig({
   markdown: {
     lineNumbers: true,
     math: false,
-    config: (md) => md.use(katexPlugin as Parameters<typeof md.use>[0], { katex, throwOnError: true, strict: 'ignore' })
+    config(md) {
+      md.use(katexPlugin as Parameters<typeof md.use>[0], { katex, throwOnError: true, strict: 'ignore' })
+      for (const rule of ['math_inline', 'math_inline_block', 'math_inline_bare_block', 'math_block']) {
+        const render = md.renderer.rules[rule]
+        if (!render) continue
+        md.renderer.rules[rule] = (tokens, index, options, env, renderer) => {
+          if (!env?.searchIndex) return render(tokens, index, options, env, renderer)
+          // Keep accessible math and TeX in search without indexing duplicate visual markup.
+          const tex = tokens[index].content.replace(/^`(.+)`$/s, '$1')
+          return katex.renderToString(tex, { output: 'mathml', strict: 'ignore' })
+        }
+      }
+    }
   }
 })
