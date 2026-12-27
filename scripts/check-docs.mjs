@@ -157,7 +157,25 @@ if (fs.existsSync(ogImage)) {
   }
 }
 
-// 6. 输出结果
+// 6. 精华版总览应按详细讲义目录的模块顺序列出每张速读卡。
+const notesIndex = fs.readFileSync(path.join(DIST, 'notes/index.html'), 'utf8')
+const essenceIndex = fs.readFileSync(path.join(DIST, 'essence/index.html'), 'utf8')
+const notesOrder = [...notesIndex.matchAll(/<a href="[^"]*\/notes\/(lecture-[^"]+)" aria-label="详细讲义：/g)]
+  .map((match) => match[1])
+const cardOrder = [...essenceIndex.matchAll(/<a class="lecture-row" href="[^"]*\/essence\/(lecture-[^"]+)"/g)]
+  .map((match) => match[1])
+const essenceSlugs = walk(ESSENCE, '.md')
+  .map((file) => path.basename(file, '.md'))
+  .filter((slug) => slug.startsWith('lecture-'))
+
+if (JSON.stringify([...cardOrder].sort()) !== JSON.stringify(essenceSlugs.sort())) {
+  errors.push(`精华版总览卡片与讲义页不一致：${cardOrder.length} 张卡片，${essenceSlugs.length} 个讲义页`)
+}
+if (JSON.stringify(cardOrder) !== JSON.stringify(notesOrder)) {
+  errors.push('精华版总览卡片与详细讲义目录的顺序不一致')
+}
+
+// 7. 输出结果
 const imageCount = [...usedImages].filter((image) =>
   fs.existsSync(path.join(PUBLIC, image))
 ).length
