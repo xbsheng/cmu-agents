@@ -410,6 +410,7 @@ npm run docs:check
 - 模块: Domains
 - 讲师: [Akari Asai](https://akariasai.github.io/)
 - Slides: [Lecture 10 slides](slides/lecture-10-deep-research-agents.pdf)
+- 录像: [Lecture 10 recording](https://www.youtube.com/watch?v=nKUBrXFQBUM)
 - 阅读材料:
   - [OpenScholar](https://www.nature.com/articles/s41586-025-10072-4)
   - [BrowseComp](https://arxiv.org/abs/2504.12516)
@@ -446,6 +447,7 @@ npm run docs:check
 
 - 模块: Training Methods
 - Slides: [Lecture 11 slides](slides/lecture-11-rl-advanced.pdf)
+- 录像: [Lecture 11 recording](https://www.youtube.com/watch?v=jKx7_fOZRzg)
 - 参考资料:
   - [MIXER](https://michaelauli.github.io/papers/iclr2016_mixer.pdf)
   - [InstructGPT](https://arxiv.org/abs/2203.02155)
@@ -480,6 +482,7 @@ npm run docs:check
 - 模块: Training Methods
 - 讲师: [Apurva Gandhi](https://apga.github.io/)
 - Slides: [Lecture 12 slides](slides/lecture-12-rl-systems.pdf)
+- 录像: [Lecture 12 recording](https://www.youtube.com/watch?v=dwR6NP9nI-8)
 - **Assignment 2 due: Eval**
 
 ### 7a · Tue, Oct 6 — Safety 1: Agent Safety
@@ -489,6 +492,7 @@ npm run docs:check
 
 - 模块: Agent Safety
 - Slides: [Lecture 13 slides](slides/lecture-13-agent-safety.pdf)
+- 录像: [Lecture 13 recording](https://www.youtube.com/watch?v=Mbonnq-PUGM)
 - 参考资料:
   - [OpenClaw incident report](https://x.com/summeryue0/status/2025774069124399363)
   - [PocketOS database-deletion incident](https://thenewstack.io/ai-agents-credential-crisis)
@@ -531,6 +535,7 @@ npm run docs:check
 - 模块: Agent Frameworks
 - 讲师: [Graham Neubig](https://www.phontron.com/)
 - Slides: [Lecture 14 slides](slides/lecture-14-openhands.pdf)
+- 录像: [Lecture 14 recording](https://www.youtube.com/watch?v=VAzZkT68h2Q)
 - 参考资料:
   - [OpenHands Software Agent SDK report](https://arxiv.org/abs/2511.03690v1)
   - [OpenHands SDK source and examples](https://github.com/OpenHands/software-agent-sdk/tree/69e26889401fe69157fff536e6a69049e6644cb3)
